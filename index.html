@@ -92,7 +92,7 @@
       </div>
 
       <!-- Menu mobile -->
-      <div data-mobile-menu class="hidden border-t border-white/10 bg-navy-950/95 backdrop-blur-xl lg:hidden">
+      <div data-mobile-menu class="hidden lg:hidden">
         <nav class="container-x flex flex-col gap-1 py-5" aria-label="Navigation mobile">
           <a href="#services" class="rounded-lg px-4 py-3 text-base font-medium text-white/80 hover:bg-white/5 hover:text-white">Services</a>
           <a href="#tarifs" class="rounded-lg px-4 py-3 text-base font-medium text-white/80 hover:bg-white/5 hover:text-white">Tarifs</a>
@@ -267,12 +267,12 @@
           <div class="mx-auto max-w-3xl text-center">
             <span class="section-kicker reveal">Des tarifs clairs</span>
             <h2 class="reveal mt-5 font-display text-3xl font-bold text-white sm:text-4xl lg:text-5xl" data-delay="80">Nos tarifs d'intervention</h2>
-            <p class="reveal mt-4 text-base leading-relaxed text-white/65" data-delay="120">Prix de référence hors taxes. Le tarif applicable est confirmé par devis avant toute intervention.</p>
+            <p class="reveal mt-4 text-base leading-relaxed text-white/65" data-delay="120">Choisissez HT ou TTC sur chaque grille pour afficher le montant correspondant. Le tarif applicable est confirmé par devis avant toute intervention.</p>
           </div>
 
           <div class="mt-12 grid gap-6 lg:grid-cols-2">
             <article class="tariff-card reveal" data-delay="80">
-              <h3>Débouchage de canalisation</h3>
+              <div class="tariff-card-head"><h3>Débouchage de canalisation</h3><div class="tariff-switch" role="group" aria-label="Prix débouchage en HT ou TTC" hidden><button type="button" data-price-mode="ht" aria-pressed="true">HT</button><button type="button" data-price-mode="ttc" aria-pressed="false">TTC</button></div></div>
               <table class="tariff-table"><thead><tr><th>Prestation</th><th>HT</th><th>TTC*</th></tr></thead><tbody>
                 <tr><td>Débouchage / dégorgement de canalisation</td><td><span class="tariff-from">À partir de</span><strong>275,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>330,00 €</strong></td></tr>
                 <tr><td>Débouchage de vide-ordures</td><td><span class="tariff-from">À partir de</span><strong>250,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>300,00 €</strong></td></tr>
@@ -280,7 +280,7 @@
             </article>
 
             <article class="tariff-card reveal" data-delay="120">
-              <h3>Pompage</h3>
+              <div class="tariff-card-head"><h3>Pompage</h3><div class="tariff-switch" role="group" aria-label="Prix pompage en HT ou TTC" hidden><button type="button" data-price-mode="ht" aria-pressed="true">HT</button><button type="button" data-price-mode="ttc" aria-pressed="false">TTC</button></div></div>
               <table class="tariff-table"><thead><tr><th>Prestation</th><th>HT</th><th>TTC*</th></tr></thead><tbody>
                 <tr><td>Fosse septique jusqu'à 1 m³</td><td><span class="tariff-from">À partir de</span><strong>279,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>334,80 €</strong></td></tr>
                 <tr><td>Bac à graisse jusqu'à 1 m³</td><td><span class="tariff-from">À partir de</span><strong>299,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>358,80 €</strong></td></tr>
@@ -290,7 +290,7 @@
             </article>
 
             <article class="tariff-card reveal" data-delay="160">
-              <h3>Inspection vidéo</h3>
+              <div class="tariff-card-head"><h3>Inspection vidéo</h3><div class="tariff-switch" role="group" aria-label="Prix inspection vidéo en HT ou TTC" hidden><button type="button" data-price-mode="ht" aria-pressed="true">HT</button><button type="button" data-price-mode="ttc" aria-pressed="false">TTC</button></div></div>
               <table class="tariff-table"><thead><tr><th>Prestation</th><th>HT</th><th>TTC*</th></tr></thead><tbody>
                 <tr><td>Inspection de contrôle, sans rapport</td><td><span class="tariff-from">À partir de</span><strong>190,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>228,00 €</strong></td></tr>
                 <tr><td>Inspection avec rapport</td><td><span class="tariff-from">À partir de</span><strong>590,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>708,00 €</strong></td></tr>
@@ -299,7 +299,7 @@
             </article>
 
             <article class="tariff-card reveal" data-delay="200">
-              <h3>Curage de canalisation</h3>
+              <div class="tariff-card-head"><h3>Curage de canalisation</h3><div class="tariff-switch" role="group" aria-label="Prix curage en HT ou TTC" hidden><button type="button" data-price-mode="ht" aria-pressed="true">HT</button><button type="button" data-price-mode="ttc" aria-pressed="false">TTC</button></div></div>
               <table class="tariff-table"><thead><tr><th>Prestation</th><th>HT</th><th>TTC*</th></tr></thead><tbody>
                 <tr><td>Jusqu'à 10 mètres linéaires</td><td><span class="tariff-from">À partir de</span><strong>350,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>420,00 €</strong></td></tr>
                 <tr><td>Mètre linéaire supplémentaire</td><td><span class="tariff-from">À partir de</span><strong>30,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>36,00 €</strong></td></tr>
@@ -308,7 +308,7 @@
             </article>
 
             <article class="tariff-card reveal lg:col-span-2" data-delay="240">
-              <h3>Autres prestations</h3>
+              <div class="tariff-card-head"><h3>Autres prestations</h3><div class="tariff-switch" role="group" aria-label="Prix des autres prestations en HT ou TTC" hidden><button type="button" data-price-mode="ht" aria-pressed="true">HT</button><button type="button" data-price-mode="ttc" aria-pressed="false">TTC</button></div></div>
               <table class="tariff-table"><thead><tr><th>Prestation</th><th>HT</th><th>TTC*</th></tr></thead><tbody>
                 <tr><td>Recherche de fuite par mise en surpression</td><td><span class="tariff-from">À partir de</span><strong>650,00 €</strong></td><td><span class="tariff-from">À partir de</span><strong>780,00 €</strong></td></tr>
                 <tr><td>Nettoyage haute pression</td><td>Sur devis</td><td>Sur devis</td></tr>
@@ -598,15 +598,20 @@
                 <input id="email" name="email" type="email" placeholder="vous@exemple.fr" class="w-full rounded-xl border border-white/10 bg-navy-950/60 px-4 py-3 text-white placeholder:text-white/30 focus:border-ember-500/50 focus:outline-none" />
               </div>
               <div>
-                <label for="service" class="mb-2 block text-sm font-medium text-white/80">Type d'intervention</label>
-                <select id="service" name="service" class="service-select w-full rounded-xl border px-4 py-3 focus:border-ember-500/50 focus:outline-none">
-                  <option>Débouchage</option>
-                  <option>Entretien des réseaux</option>
-                  <option>Vidange de fosses</option>
-                  <option>Pompage</option>
-                  <option>Curage</option>
-                  <option>Inspection caméra</option>
-                </select>
+                <fieldset>
+                  <legend class="mb-2 text-sm font-medium text-white/80">Type d'intervention</legend>
+                  <details class="service-picker" data-service-picker>
+                    <summary><span data-service-label>Débouchage</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg></summary>
+                    <div class="service-picker-menu" role="group" aria-label="Choisir le type d'intervention">
+                      <label><input type="radio" name="service" value="Débouchage" aria-label="Débouchage" checked /><span>Débouchage</span></label>
+                      <label><input type="radio" name="service" value="Entretien des réseaux" aria-label="Entretien des réseaux" /><span>Entretien des réseaux</span></label>
+                      <label><input type="radio" name="service" value="Vidange de fosses" aria-label="Vidange de fosses" /><span>Vidange de fosses</span></label>
+                      <label><input type="radio" name="service" value="Pompage" aria-label="Pompage" /><span>Pompage</span></label>
+                      <label><input type="radio" name="service" value="Curage" aria-label="Curage" /><span>Curage</span></label>
+                      <label><input type="radio" name="service" value="Inspection caméra" aria-label="Inspection caméra" /><span>Inspection caméra</span></label>
+                    </div>
+                  </details>
+                </fieldset>
               </div>
               <div>
                 <label for="message" class="mb-2 block text-sm font-medium text-white/80">Votre message</label>

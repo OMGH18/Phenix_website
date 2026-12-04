@@ -45,6 +45,46 @@ mobileMenu?.querySelectorAll('a').forEach((a) =>
   a.addEventListener('click', () => toggleMenu(false)),
 )
 
+/* Tarifs : chaque grille affiche un seul montant, HT ou TTC. */
+document.querySelectorAll('#tarifs .tariff-card').forEach((card) => {
+  const switcher = card.querySelector('.tariff-switch')
+  if (!switcher) return
+
+  const setPriceMode = (mode) => {
+    card.dataset.priceMode = mode
+    switcher.querySelectorAll('button[data-price-mode]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.priceMode === mode))
+    })
+  }
+
+  switcher.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-price-mode]')
+    if (button) setPriceMode(button.dataset.priceMode)
+  })
+
+  setPriceMode('ht')
+  switcher.hidden = false
+})
+document.documentElement.classList.add('has-price-switch')
+
+/* Formulaire : liste opaque avec sélection conservée pour l'envoi. */
+const servicePicker = document.querySelector('[data-service-picker]')
+servicePicker?.querySelectorAll('input[name="service"]').forEach((input) => {
+  input.addEventListener('change', () => {
+    servicePicker.querySelector('[data-service-label]').textContent = input.value
+    servicePicker.open = false
+  })
+})
+document.addEventListener('pointerdown', (event) => {
+  if (servicePicker?.open && !servicePicker.contains(event.target)) servicePicker.open = false
+})
+servicePicker?.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && servicePicker.open) {
+    servicePicker.open = false
+    servicePicker.querySelector('summary').focus()
+  }
+})
+
 /* -------------------------------------------------------
    2b. Micro-interaction de profondeur sur les cartes
    ------------------------------------------------------- */
