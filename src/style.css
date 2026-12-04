@@ -717,6 +717,20 @@ body {
   border-bottom: 0;
 }
 
+#tarifs .tariff-table .tariff-from {
+  display: block;
+  margin-bottom: 0.1rem;
+  color: #78847b;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+
+#tarifs .tariff-table td strong {
+  color: #173827;
+  font-weight: 750;
+}
+
 @media (max-width: 520px) {
   #tarifs .tariff-table { font-size: 0.78rem; }
   #tarifs .tariff-table th,
@@ -745,8 +759,36 @@ body {
 .hero-photo-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 29, 20, 0.04) 52%, rgba(8, 29, 20, 0.36));
+  background: linear-gradient(180deg, rgba(8, 29, 20, 0.02) 68%, rgba(8, 29, 20, 0.18));
   pointer-events: none;
+}
+
+/* Portrait photo supplied by the business: preserve the full vehicle and context. */
+.hero-visual--portrait,
+.hero-photo--portrait {
+  aspect-ratio: 4 / 5;
+  min-height: 0;
+}
+
+.hero-photo--portrait {
+  object-position: center center;
+}
+
+#service.service-select {
+  border-color: rgba(215, 184, 90, 0.45);
+  background-color: #fff;
+  color: #173827;
+  color-scheme: light;
+}
+
+#service.service-select:focus {
+  border-color: #b98f2d;
+  box-shadow: 0 0 0 3px rgba(185, 143, 45, 0.2);
+}
+
+#service.service-select option {
+  background-color: #fff;
+  color: #173827;
 }
 
 @media (min-width: 1024px) {
